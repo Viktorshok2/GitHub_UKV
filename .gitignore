@@ -1,0 +1,11 @@
+# Большие данные
+data/
+results/
+
+# Python кэш
+__pycache__/
+*.pyc
+
+# Временные файлы
+*.tmp
+*.log
